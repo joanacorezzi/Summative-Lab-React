@@ -1,0 +1,33 @@
+{
+  "store_info": [
+    {
+      "id": "1",
+      "name": "Coffee R Us",
+      "description": "The go to store for coffee",
+      "phone_number": "555-5555"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Vanilla Bean",
+      "description": "Medium Roast, nutty flavor",
+      "origin": "Columbia",
+      "price": 15
+    },
+    {
+      "id": "2",
+      "name": "House Blend",
+      "description": "Dark Roast, rich flavor",
+      "origin": "Vietnam",
+      "price": 12
+    },
+    {
+      "id": "2c7b",
+      "name": "Test Coffee",
+      "description": "Just a test",
+      "origin": "Testland",
+      "price": 5
+    }
+  ]
+}
